@@ -8,6 +8,7 @@ I build small, sharp open-source tools for security work. Writing at **[muratbek
 
 | Project | What it does |
 |---|---|
+| [**trustreach**](https://github.com/garag0l/trustreach) | AWS trust & blast-radius toolkit: one read-only CLI over IAM trust-policy drift, third-party vendor reach, and secret blast-radius — plus a no-install [**browser UI**](https://garag0l.github.io/trustreach/) that runs the checks in WebAssembly (nothing leaves the page). SARIF → code scanning. |
 | [**agentcore-iam-audit**](https://github.com/garag0l/agentcore-iam-audit) | Finds Amazon Bedrock AgentCore IAM paths: agents reaching other agents' memory, runtimes, code interpreters and tool credentials, and code-interpreter privilege escalation. |
 | [**mcp-sdk-audit**](https://github.com/garag0l/mcp-sdk-audit) | Finds MCP SDK versions with known advisories (TypeScript, Python, Go, Rust, Ruby, PHP, Inspector), and the code that stays exposed after you upgrade. Zero deps, SARIF, GitHub Action. |
 | [**semgrep-rules-mcp**](https://github.com/garag0l/semgrep-rules-mcp) | Semgrep rules for MCP servers: tool poisoning, shell injection from tool arguments, and the SDK settings 2026's advisories made mandatory. |
