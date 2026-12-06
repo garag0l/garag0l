@@ -27,6 +27,7 @@ Drop-in skills for Claude Code and the Claude app. Clone into `~/.claude/skills/
 
 | Skill | What it does |
 |---|---|
+| [**pentest-finding-writer**](https://github.com/garag0l/pentest-finding-writer) | Paste your messy testing notes and get back a finding a client can act on: a specific title, honest impact, steps anyone can follow, redacted evidence and a real fix. The CVSS 3.1 score is computed by a bundled calculator, and a linter catches score mismatches and unredacted secrets before you send it. |
 | [**iam-privesc-finder**](https://github.com/garag0l/iam-privesc-finder) | Hand Claude your AWS account's IAM export and get back every user and role that can make itself admin: 30 known escalation paths plus role chains, each with the permissions behind it, a read-only confirmation step, and the policy fix. Offline, standard-library Python. |
 | [**nmap-recon-triage**](https://github.com/garag0l/nmap-recon-triage) | Hand Claude your Nmap XML and get back the plan a pentester would write on a whiteboard: what the scan already proves, which service to attack first, and the exact next commands with host and port filled in. Never sends a packet. |
 
