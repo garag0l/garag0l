@@ -21,6 +21,15 @@ I build small, sharp open-source tools for security work. Writing at **[muratbek
 | [**trust-policy-watch**](https://github.com/garag0l/trust-policy-watch) | Snapshots AWS IAM role trust policies and diffs them to catch `UpdateAssumeRolePolicy` persistence — new external/wildcard principals, dropped ExternalId/MFA. Read-only, SARIF. |
 | [**skills-lock**](https://github.com/garag0l/skills-lock) | Pins a lockfile of SHA-256 hashes for your installed Claude Code / Codex agent skills and flags any later tampering or drift. Zero dependencies. |
 
+#### 🧠 Claude skills
+
+Drop-in skills for Claude Code and the Claude app. Clone into `~/.claude/skills/` and ask in plain language.
+
+| Skill | What it does |
+|---|---|
+| [**iam-privesc-finder**](https://github.com/garag0l/iam-privesc-finder) | Hand Claude your AWS account's IAM export and get back every user and role that can make itself admin: 30 known escalation paths plus role chains, each with the permissions behind it, a read-only confirmation step, and the policy fix. Offline, standard-library Python. |
+| [**nmap-recon-triage**](https://github.com/garag0l/nmap-recon-triage) | Hand Claude your Nmap XML and get back the plan a pentester would write on a whiteboard: what the scan already proves, which service to attack first, and the exact next commands with host and port filled in. Never sends a packet. |
+
 #### 🇹🇲 Türkmen dili / Turkmen language
 
 | Project | What it does |
