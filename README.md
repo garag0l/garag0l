@@ -8,6 +8,7 @@ I build small, sharp open-source tools for security work. Writing at **[muratbek
 
 | Project | What it does |
 |---|---|
+| [**offsec-compass**](https://github.com/garag0l/offsec-compass) 🧭 | **Start here.** An interactive [**router**](https://garag0l.github.io/offsec-compass/) for these tools: pick what you're assessing and it points you to the right repo(s), the exact read-only commands, and the in-browser runners. It never sees your live credentials. |
 | [**trustreach**](https://github.com/garag0l/trustreach) | AWS trust & blast-radius toolkit: one read-only CLI over IAM trust-policy drift, third-party vendor reach, and secret blast-radius — plus a no-install [**browser UI**](https://garag0l.github.io/trustreach/) that runs the checks in WebAssembly (nothing leaves the page). SARIF → code scanning. |
 | [**source-pivot**](https://github.com/garag0l/source-pivot) | Links many AWS identities and accounts back to **one attacker source** (IP, /24, user-agent) across principals, accounts and weeks — the CloudTrail axis most detection misses. Burst, harvest→execute and dormancy-return scoring; text/JSON/Markdown incident timelines; `--ioc` mode, plus a no-install [**browser UI**](https://garag0l.github.io/source-pivot/) that runs the engine in WebAssembly (nothing leaves the page). Zero deps. |
 | [**agentcore-iam-audit**](https://github.com/garag0l/agentcore-iam-audit) | Finds Amazon Bedrock AgentCore IAM paths: agents reaching other agents' memory, runtimes, code interpreters and tool credentials, and code-interpreter privilege escalation. |
