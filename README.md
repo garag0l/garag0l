@@ -33,6 +33,8 @@ Drop-in skills for Claude Code and the Claude app. Clone into `~/.claude/skills/
 | [**api-security-test-planner**](https://github.com/garag0l/api-security-test-planner) | Give Claude an OpenAPI or Swagger spec and get back an API test plan you can work through in order: every endpoint inventoried, the risky ones flagged, and concrete test cases mapped to the OWASP API Security Top 10, with a role-by-endpoint authorization matrix. A bundled parser does the flagging. |
 | [**jwt-security-tester**](https://github.com/garag0l/jwt-security-tester) | Paste a JWT and get back the weaknesses a pentester tests for: `alg:none`, a guessable HMAC secret cracked from a wordlist, `kid`/`jku` injection, missing or ignored expiry, and secrets sitting in the payload — each with how to confirm it on the live server. Offline, standard-library Python. |
 | [**sigma-rule-writer**](https://github.com/garag0l/sigma-rule-writer) | Describe suspicious activity in plain English and get back a valid Sigma rule: the right logsource, selections with correct field modifiers, a condition, a severity and MITRE ATT&CK tags. A bundled generator makes the YAML structure deterministic instead of guessed. |
+| [**phish-triage**](https://github.com/garag0l/phish-triage) | Parse a raw email and score the phishing signals — SPF/DKIM/DMARC, lookalike domains, disguised links, bad attachments — into a verdict and defanged IOCs. |
+| [**palette-kit**](https://github.com/garag0l/palette-kit) | A seed color or a vibe → a full, WCAG-checked palette with CSS variables and an SVG swatch sheet. |
 
 #### 🇹🇲 Türkmen dili / Turkmen language
 
