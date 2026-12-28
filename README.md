@@ -23,7 +23,7 @@ I build small, sharp open-source tools for security work. Writing at **[muratbek
 
 #### 🧠 Claude skills
 
-Free skills for Claude Code and other coding agents. Install one with `npx skills add garag0l/<name>`, then ask in plain language.
+Free skills for Claude Code and other coding agents. Install one with `npx skills add garag0l/<name>`, then ask in plain language. The full list is at [muratbekgi.com/skills](https://muratbekgi.com/skills/).
 
 | Skill | What it does |
 |---|---|
