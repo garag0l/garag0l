@@ -23,7 +23,7 @@ I build small, sharp open-source tools for security work. Writing at **[muratbek
 
 #### 🧠 Claude skills
 
-Drop-in skills for Claude Code and the Claude app. Clone into `~/.claude/skills/` and ask in plain language.
+Free skills for Claude Code and other coding agents. Install one with `npx skills add garag0l/<name>`, then ask in plain language.
 
 | Skill | What it does |
 |---|---|
@@ -35,6 +35,12 @@ Drop-in skills for Claude Code and the Claude app. Clone into `~/.claude/skills/
 | [**sigma-rule-writer**](https://github.com/garag0l/sigma-rule-writer) | Describe suspicious activity in plain English and get back a valid Sigma rule: the right logsource, selections with correct field modifiers, a condition, a severity and MITRE ATT&CK tags. A bundled generator makes the YAML structure deterministic instead of guessed. |
 | [**phish-triage**](https://github.com/garag0l/phish-triage) | Parse a raw email and score the phishing signals — SPF/DKIM/DMARC, lookalike domains, disguised links, bad attachments — into a verdict and defanged IOCs. |
 | [**palette-kit**](https://github.com/garag0l/palette-kit) | A seed color or a vibe → a full, WCAG-checked palette with CSS variables and an SVG swatch sheet. |
+| [**agent-cred-audit**](https://github.com/garag0l/agent-cred-audit) | Find every AI agent token and cloud credential on a dev machine, and what to rotate first. Read-only, offline, never prints a secret. |
+| [**fineprint**](https://github.com/garag0l/fineprint) | See what an MCP server can do before you install it: which tools only read, which can destroy something, and how much context they cost. |
+| [**sincerely**](https://github.com/garag0l/sincerely) | Check whether your cover letter sounds like AI. Scores it out of 100 and shows every line that gave it away. [Try it in your browser](https://sincerely.muratbekgi.com). |
+| [**resume-tailor**](https://github.com/garag0l/resume-tailor) | Compare your resume with a job post: what you cover, what you're missing, and which bullets to lead with. |
+| [**readme-hero**](https://github.com/garag0l/readme-hero) | An animated terminal for your README, made from a real run of your command. One SVG, no GIF. |
+| [**squeegee**](https://github.com/garag0l/squeegee) | Before and after images for a GitHub README. Two pictures in, one SVG out that wipes between them. |
 
 #### 🇹🇲 Türkmen dili / Turkmen language
 
